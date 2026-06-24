@@ -1,0 +1,15 @@
+hostname Router0
+
+interface FastEthernet0/0
+ ip address 192.168.1.1 255.255.255.0
+
+interface Serial0/0/0
+ ip address 172.16.0.1 255.255.0.0
+ clock rate 2000000
+
+router rip
+ version 2
+ network 172.16.0.0
+ network 192.168.1.0
+
+end
